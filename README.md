@@ -25,4 +25,10 @@ The project runs two copies of the game when you play alone or host: your game a
 2. Close the launcher and run `SETUP` again. Type `Y` when it asks about the graphics settings of your old launcher.
 3. SETUP tells you if your PC has enough memory to host. If not, join your friend instead. Then the server runs on your friend's PC.
 
+## If something does not work
+
+`setup-update.zip` also has `REPORT`. Extract it into the folder `Fortnite-MSK`, try to play, then double-click `REPORT` and send the file `report.txt` to your friend. It lists memory, missing files, antivirus messages and the last lines of the logs. It sends nothing by itself.
+
+The easy icon only works on your own server. When you join a friend, your friend's icon decides.
+
 SHA-256 of the zip: `9D4C6488F18D486F0EC2CB9B512629690BECF954D34276EAB1907AEB675965CA`
