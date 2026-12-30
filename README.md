@@ -17,4 +17,12 @@ It is your PC and your decision. Do not turn off your antivirus. If Defender rem
 3. Open the folder `Fortnite-MSK` and double-click `SETUP`.
 4. Read `README.txt` in that folder. It explains how to play alone, host and join.
 
+## If your PC freezes
+
+The project runs two copies of the game when you play alone or host: your game and the server. The server alone needs about 5 GB of memory.
+
+1. Download `setup-update.zip` above, extract it into the folder `Fortnite-MSK` and replace the old `setup.py`.
+2. Close the launcher and run `SETUP` again. Type `Y` when it asks about the graphics settings of your old launcher.
+3. SETUP tells you if your PC has enough memory to host. If not, join your friend instead. Then the server runs on your friend's PC.
+
 SHA-256 of the zip: `9D4C6488F18D486F0EC2CB9B512629690BECF954D34276EAB1907AEB675965CA`
